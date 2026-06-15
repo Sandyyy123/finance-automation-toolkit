@@ -1,0 +1,6 @@
+# Core demo uses only the Python standard library (Decimal, dataclasses).
+# Optional extras used in production deployments of this toolkit:
+# pandas        # large-dataset ETL / cleaning
+# openpyxl      # Excel read/write
+# sqlalchemy    # SQL source/sink connectors
+# streamlit     # self-service dashboard layer
